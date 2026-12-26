@@ -57,7 +57,7 @@ mark prices. Prices only drive sizing; orders are market orders.
 - `node/bind.mjs` — bind-by-receipt helper that writes `PREDICTED.json`.
 - `PREDICTED.json` — signed bind receipt tying the predicted.gg agent to this entry.
 - `main.ts` — sandbox entrypoint; copies `PREDICTED.json` to `/output` (offline,
-  no secrets). `main.py` / `python/` are the starter's Python equivalents.
+  no secrets). This entry is Node-only.
 - `LICENSE` — MIT.
 
 No API keys or secrets are committed; the bot reads `CT_API_KEY` from the
